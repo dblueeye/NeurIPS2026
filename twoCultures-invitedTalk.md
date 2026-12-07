@@ -1,0 +1,3 @@
+- Mechanistic model (statistical?) v. black-box ML model
+- Example on some physical model $F=ma+$friction$+$noise
+- 
